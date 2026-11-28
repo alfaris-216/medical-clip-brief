@@ -2,6 +2,12 @@
 
 Brief for one AI-generated disassembly + reassembly clip of the "medical" mattress, built on the approved v3 edit. Every reference image is in this repo; each layer below has its own picture, so nothing is left to guess.
 
+## فيديو المرجع للحركة والستايل (اتفرج عليه قبل ما تبدأ)
+الحركة والإيقاع والستايل لازم يبقوا زي الفيديو ده: نفس فتحة الطبقات، نفس لحظة ظهور الليبلات، نفس ستايل الكابشنز والختمة — بس بالطبقات الحقيقية من الصور فوق، مش بمرتبة السوستة.
+
+- v17 — المرجع الأساسي (السوستة سوفت، 36 ثانية): https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/1-v17-style-reference-spring-soft.mp4
+- v16 — نسخة أقدم بنفس الأسلوب (44 ثانية): https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/2-v16-style-reference-spring.mp4
+
 ## الصور المرجعية (دي المرجع الوحيد للشكل — ممنوع اختراع شكل تاني)
 
 المرتبة مقفولة (زي الصورة النهائية):
