@@ -1,16 +1,36 @@
 # medical-v4 — كليب فك وتركيب متولد لمرتبة الطبي
 
-Brief for one AI-generated disassembly + reassembly clip of the "medical" mattress, built on the approved v3 edit. Everything you need is in this repo: the reference image `1-medical-closed.png` and this brief.
+Brief for one AI-generated disassembly + reassembly clip of the "medical" mattress, built on the approved v3 edit. Every reference image is in this repo; each layer below has its own picture, so nothing is left to guess.
 
-## الملفات
-- `1-medical-closed.png` — صورة المرتبة المعتمدة (عنابي + لوجو الحصان الأبيض فوق + بادج الجنب). دي المرجع الوحيد للشكل.
+## الصور المرجعية (دي المرجع الوحيد للشكل — ممنوع اختراع شكل تاني)
+
+المرتبة مقفولة (زي الصورة النهائية):
+![المرتبة كاملة](https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/1-medical-closed.png)
+`1-medical-closed.png` — https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/1-medical-closed.png
+
+الطبقة 1 — قماش علوي (عنابي مشجّر + لوجو الحصان الأبيض + شريط الجنب):
+![قماش علوي](https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/1-medical-top-fabric.png)
+`1-medical-top-fabric.png` — https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/1-medical-top-fabric.png
+
+الطبقة 2 — إسفنج سوفت (بلوك كريمي سادة):
+![إسفنج سوفت](https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/2-medical-soft-foam.png)
+`2-medical-soft-foam.png` — https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/2-medical-soft-foam.png
+
+الطبقة 3 — قلب ريبوند طبي (بلوك حبيبي متعدد الألوان، أزرق/كريمي/رمادي — ده شكل القطاع المعتمد):
+![قلب ريبوند طبي](https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/3-medical-rebond-core.png)
+`3-medical-rebond-core.png` — https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/3-medical-rebond-core.png
+
+الطبقة 4 — قماش سفلي (عنابي + شريط الجنب):
+![قماش سفلي](https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/4-medical-bottom-fabric.png)
+`4-medical-bottom-fabric.png` — https://raw.githubusercontent.com/alfaris-216/medical-clip-brief/main/4-medical-bottom-fabric.png
 
 ## المطلوب: الكليب
 مشهد واحد، كاميرا ثابتة، والحركة **متولدة كليب واحد**. ممنوع تحريك صور ثابتة وممنوع قص ولصق طبقات.
 
 - المرتبة زي الصورة بالظبط: نفس القماش العنابي المشجّر، نفس اللوجو فوق، نفس بادج الجنب، نفس الألوان. ممنوع تغيير المرتبة أو اختراع شكل/لوجو/طبقات زيادة.
+- كل طبقة تطلع في الكليب بنفس شكل صورتها المرجعية فوق: القماش العلوي عنابي مشجّر بلوجو، الإسفنج سوفت كريمي سادة، قلب الريبوند حبيبي متعدد الألوان، القماش السفلي عنابي ببطانة.
 - ممنوع أشخاص أو أيادي أو وشوش.
-- الطبقات 4 بس من فوق لتحت: قماش علوي ← إسفنج سوفت (كريمي) ← قلب ريبوند طبي (بلوك حبيبي متعدد الألوان زي القطاع المعتمد) ← قماش سفلي.
+- الطبقات 4 بس من فوق لتحت: قماش علوي ← إسفنج سوفت (كريمي) ← قلب ريبوند طبي (بلوك حبيبي متعدد الألوان زي صورته) ← قماش سفلي.
 - أسماء الطبقات على الشاشة بالعربي: «قماش»، «إسفنج سوفت»، «قلب ريبوند طبي».
 - الحركة: مقفولة ← القماش العلوي يرتفع والطبقات تتفتح وتتباعد في حركة واحدة ناعمة ← الستاك يثبت مفتوح لحظة ← الطبقات ترجع تتجمع وتتقفل في مرتبة واحدة زي الصورة.
 - خلفية كريمي سادة، من غير هالة أو توهج، من غير زووم ولا لف كاميرا ولا اهتزاز، وقماش بنسيج حقيقي وتفاصيل واضحة.
